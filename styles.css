@@ -48,6 +48,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid #f59a51; outline-offs
 .hero::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(5,43,68,.98) 0%, rgba(5,43,68,.94) 35%, rgba(5,43,68,.56) 65%, rgba(5,43,68,.18) 100%); content: ""; }
 .hero-inner { position: relative; min-height: 620px; display: flex; align-items: center; padding-block: 68px; }
 .hero-copy { width: min(58%, 570px); }
+.page-hero { background: linear-gradient(115deg, #052b44 30%, #075a7b 100%); color: white; padding-block: 100px 80px; border-bottom: 1px solid rgba(255,255,255,.1); }
+.page-hero h1 { font: 800 clamp(43px, 4.7vw, 66px)/1.12 var(--display); letter-spacing: -2.6px; margin: 0 0 15px; }
+.page-hero p { font-size: 18px; color: #b7d9e2; margin: 0; }
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 19px; color: var(--blue-dark); font-size: 11px; font-weight: 700; letter-spacing: 1.65px; text-transform: uppercase; }
 .eyebrow > span { width: 27px; height: 3px; background: var(--orange); }
 .eyebrow-light { color: #b7d9e2; }
